@@ -26,74 +26,136 @@ public class NewJFrame extends javax.swing.JFrame {
     private void initComponents() {
 
         jProgressBar1 = new javax.swing.JProgressBar();
-        jRadioButton1 = new javax.swing.JRadioButton();
         jScrollBar1 = new javax.swing.JScrollBar();
-        jButtonEnviar = new javax.swing.JButton();
+        jButtonMacaco = new javax.swing.JButton();
         jLabeltitle = new javax.swing.JLabel();
-        jTextFieldNome = new javax.swing.JTextField();
         jLabelNome = new javax.swing.JLabel();
         jLabeltitle1 = new javax.swing.JLabel();
+        jLabeltitle2 = new javax.swing.JLabel();
+        jButtoncomecar = new javax.swing.JButton();
+        jLabeltitle3 = new javax.swing.JLabel();
+        Jbutonlimpar = new javax.swing.JButton();
+        jTextFieldNome = new javax.swing.JTextField();
+        jLabelSmile = new javax.swing.JLabel();
+        Jbutonlimpar1 = new javax.swing.JButton();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setBackground(new java.awt.Color(204, 0, 255));
+        setBackground(new java.awt.Color(0, 0, 0));
 
-        jRadioButton1.setText("jRadioButton1");
-
-        jButtonEnviar.setBackground(new java.awt.Color(0, 0, 0));
-        jButtonEnviar.setFont(new java.awt.Font("Arial Black", 0, 36)); // NOI18N
-        jButtonEnviar.setForeground(new java.awt.Color(255, 0, 51));
-        jButtonEnviar.setIcon(new javax.swing.ImageIcon("C:\\Users\\info2510\\Downloads\\apenasComece_11zon.jpg")); // NOI18N
-        jButtonEnviar.setText("APENAS COMECE");
-        jButtonEnviar.addActionListener(new java.awt.event.ActionListener() {
+        jButtonMacaco.setBackground(new java.awt.Color(0, 0, 0));
+        jButtonMacaco.setFont(new java.awt.Font("Arial Black", 0, 36)); // NOI18N
+        jButtonMacaco.setForeground(new java.awt.Color(255, 0, 51));
+        jButtonMacaco.setIcon(new javax.swing.ImageIcon("C:\\Users\\info2510\\Downloads\\apenasComece_11zon.jpg")); // NOI18N
+        jButtonMacaco.setText("APENAS COMECE");
+        jButtonMacaco.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
-                jButtonEnviarActionPerformed(evt);
+                jButtonMacacoActionPerformed(evt);
             }
         });
 
         jLabeltitle.setBackground(new java.awt.Color(153, 0, 153));
-        jLabeltitle.setFont(new java.awt.Font("Segoe UI Historic", 0, 48)); // NOI18N
-        jLabeltitle.setForeground(new java.awt.Color(255, 255, 51));
-        jLabeltitle.setText("Apenas comece");
+        jLabeltitle.setFont(new java.awt.Font("Arial Black", 0, 48)); // NOI18N
+        jLabeltitle.setForeground(new java.awt.Color(204, 0, 0));
+        jLabeltitle.setText("MONKEY DO IT");
 
+        jLabelNome.setFont(new java.awt.Font("Impact", 0, 48)); // NOI18N
+        jLabelNome.setText("Digite o seu nome");
+
+        jLabeltitle1.setBackground(new java.awt.Color(204, 255, 204));
+        jLabeltitle1.setFont(new java.awt.Font("Arial Black", 0, 48)); // NOI18N
+        jLabeltitle1.setForeground(new java.awt.Color(255, 0, 51));
+        jLabeltitle1.setText("Apenas comece");
+
+        jLabeltitle2.setBackground(new java.awt.Color(204, 255, 204));
+        jLabeltitle2.setFont(new java.awt.Font("Arial Black", 0, 48)); // NOI18N
+        jLabeltitle2.setForeground(new java.awt.Color(255, 0, 51));
+        jLabeltitle2.setText("Apenas comece");
+
+        jButtoncomecar.setBackground(new java.awt.Color(0, 0, 0));
+        jButtoncomecar.setFont(new java.awt.Font("Arial Black", 0, 48)); // NOI18N
+        jButtoncomecar.setForeground(new java.awt.Color(204, 0, 0));
+        jButtoncomecar.setText("COMEÇAR!");
+        jButtoncomecar.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                jButtoncomecarActionPerformed(evt);
+            }
+        });
+
+        jLabeltitle3.setBackground(new java.awt.Color(204, 255, 204));
+        jLabeltitle3.setFont(new java.awt.Font("Arial Black", 0, 48)); // NOI18N
+        jLabeltitle3.setForeground(new java.awt.Color(255, 0, 51));
+        jLabeltitle3.setText("Apenas comece");
+
+        Jbutonlimpar.setBackground(new java.awt.Color(0, 0, 0));
+        Jbutonlimpar.setFont(new java.awt.Font("Arial Black", 0, 14)); // NOI18N
+        Jbutonlimpar.setForeground(new java.awt.Color(204, 0, 0));
+        Jbutonlimpar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/Monkey-typing.ico.jpg"))); // NOI18N
+        Jbutonlimpar.setText("LIMPAR");
+        Jbutonlimpar.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                JbutonlimparActionPerformed(evt);
+            }
+        });
+
+        jTextFieldNome.setFont(new java.awt.Font("Segoe UI Black", 0, 12)); // NOI18N
+        jTextFieldNome.setText("Seu Nome Aqui Seu Fudido");
         jTextFieldNome.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
                 jTextFieldNomeActionPerformed(evt);
             }
         });
 
-        jLabelNome.setFont(new java.awt.Font("Impact", 0, 48)); // NOI18N
-        jLabelNome.setText("Digite o seu nome");
+        jLabelSmile.setBackground(new java.awt.Color(0, 0, 0));
+        jLabelSmile.setFont(new java.awt.Font("Rubik", 0, 12)); // NOI18N
+        jLabelSmile.setForeground(new java.awt.Color(204, 0, 0));
+        jLabelSmile.setText(" ");
+        jLabelSmile.setEnabled(false);
 
-        jLabeltitle1.setBackground(new java.awt.Color(204, 255, 204));
-        jLabeltitle1.setFont(new java.awt.Font("Segoe UI Historic", 0, 48)); // NOI18N
-        jLabeltitle1.setForeground(new java.awt.Color(255, 255, 51));
-        jLabeltitle1.setText("Apenas comece");
+        Jbutonlimpar1.setBackground(new java.awt.Color(0, 0, 0));
+        Jbutonlimpar1.setFont(new java.awt.Font("Arial Black", 0, 14)); // NOI18N
+        Jbutonlimpar1.setForeground(new java.awt.Color(204, 0, 0));
+        Jbutonlimpar1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/macaco dedo.jpg"))); // NOI18N
+        Jbutonlimpar1.setText("ADEUS");
+        Jbutonlimpar1.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                Jbutonlimpar1ActionPerformed(evt);
+            }
+        });
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, layout.createSequentialGroup()
+                .addContainerGap(751, Short.MAX_VALUE)
                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                     .addGroup(layout.createSequentialGroup()
-                        .addContainerGap()
+                        .addGap(6, 6, 6)
+                        .addComponent(jButtonMacaco, javax.swing.GroupLayout.PREFERRED_SIZE, 649, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addGroup(layout.createSequentialGroup()
                         .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                             .addGroup(layout.createSequentialGroup()
+                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 115, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                                    .addComponent(jRadioButton1)
-                                    .addComponent(jLabelNome, javax.swing.GroupLayout.PREFERRED_SIZE, 376, javax.swing.GroupLayout.PREFERRED_SIZE))
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                                .addComponent(jTextFieldNome, javax.swing.GroupLayout.PREFERRED_SIZE, 252, javax.swing.GroupLayout.PREFERRED_SIZE))
+                                    .addComponent(jLabeltitle2, javax.swing.GroupLayout.PREFERRED_SIZE, 436, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                    .addComponent(jLabeltitle1, javax.swing.GroupLayout.PREFERRED_SIZE, 436, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                    .addComponent(jLabeltitle3, javax.swing.GroupLayout.PREFERRED_SIZE, 436, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                    .addGroup(layout.createSequentialGroup()
+                                        .addComponent(jButtoncomecar, javax.swing.GroupLayout.PREFERRED_SIZE, 414, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                        .addGap(15, 15, 15)
+                                        .addComponent(jLabelSmile))))
                             .addGroup(layout.createSequentialGroup()
-                                .addGap(6, 6, 6)
-                                .addComponent(jButtonEnviar, javax.swing.GroupLayout.PREFERRED_SIZE, 648, javax.swing.GroupLayout.PREFERRED_SIZE))))
-                    .addGroup(layout.createSequentialGroup()
-                        .addGap(148, 148, 148)
-                        .addComponent(jLabeltitle, javax.swing.GroupLayout.PREFERRED_SIZE, 400, javax.swing.GroupLayout.PREFERRED_SIZE))
-                    .addGroup(layout.createSequentialGroup()
-                        .addGap(148, 148, 148)
-                        .addComponent(jLabeltitle1, javax.swing.GroupLayout.PREFERRED_SIZE, 400, javax.swing.GroupLayout.PREFERRED_SIZE)))
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 548, Short.MAX_VALUE)
+                                .addComponent(jLabelNome, javax.swing.GroupLayout.PREFERRED_SIZE, 376, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addGap(29, 29, 29)
+                                .addComponent(jTextFieldNome, javax.swing.GroupLayout.PREFERRED_SIZE, 241, javax.swing.GroupLayout.PREFERRED_SIZE))
+                            .addGroup(layout.createSequentialGroup()
+                                .addGap(157, 157, 157)
+                                .addComponent(jLabeltitle, javax.swing.GroupLayout.PREFERRED_SIZE, 400, javax.swing.GroupLayout.PREFERRED_SIZE)))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addComponent(Jbutonlimpar, javax.swing.GroupLayout.PREFERRED_SIZE, 174, javax.swing.GroupLayout.PREFERRED_SIZE)
+                            .addComponent(Jbutonlimpar1, javax.swing.GroupLayout.PREFERRED_SIZE, 174, javax.swing.GroupLayout.PREFERRED_SIZE))))
+                .addGap(381, 381, 381)
                 .addComponent(jScrollBar1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addContainerGap())
         );
@@ -101,37 +163,67 @@ public class NewJFrame extends javax.swing.JFrame {
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(layout.createSequentialGroup()
                 .addContainerGap()
-                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                .addComponent(jScrollBar1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addContainerGap())
+            .addGroup(layout.createSequentialGroup()
+                .addGap(15, 15, 15)
+                .addComponent(jLabeltitle, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addGap(18, 18, 18)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
+                    .addComponent(jLabelNome, javax.swing.GroupLayout.PREFERRED_SIZE, 66, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(jTextFieldNome, javax.swing.GroupLayout.PREFERRED_SIZE, 79, javax.swing.GroupLayout.PREFERRED_SIZE))
+                .addGap(12, 12, 12)
+                .addComponent(jButtonMacaco)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
                     .addGroup(layout.createSequentialGroup()
-                        .addComponent(jScrollBar1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                        .addContainerGap())
-                    .addGroup(layout.createSequentialGroup()
-                        .addGap(13, 13, 13)
-                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.TRAILING)
-                            .addGroup(layout.createSequentialGroup()
-                                .addComponent(jRadioButton1)
-                                .addGap(4, 4, 4)
-                                .addComponent(jLabelNome, javax.swing.GroupLayout.PREFERRED_SIZE, 66, javax.swing.GroupLayout.PREFERRED_SIZE))
-                            .addComponent(jTextFieldNome, javax.swing.GroupLayout.PREFERRED_SIZE, 82, javax.swing.GroupLayout.PREFERRED_SIZE))
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(jButtonEnviar)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 7, Short.MAX_VALUE)
-                        .addComponent(jLabeltitle, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, 8, Short.MAX_VALUE)
                         .addComponent(jLabeltitle1, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
-                        .addGap(206, 206, 206))))
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(jLabeltitle2, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                        .addComponent(jLabeltitle3, javax.swing.GroupLayout.PREFERRED_SIZE, 75, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                            .addGroup(layout.createSequentialGroup()
+                                .addGap(111, 111, 111)
+                                .addComponent(jButtoncomecar, javax.swing.GroupLayout.PREFERRED_SIZE, 134, javax.swing.GroupLayout.PREFERRED_SIZE))
+                            .addGroup(layout.createSequentialGroup()
+                                .addGap(149, 149, 149)
+                                .addComponent(jLabelSmile, javax.swing.GroupLayout.PREFERRED_SIZE, 65, javax.swing.GroupLayout.PREFERRED_SIZE))))
+                    .addGroup(layout.createSequentialGroup()
+                        .addComponent(Jbutonlimpar, javax.swing.GroupLayout.PREFERRED_SIZE, 37, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addGap(18, 18, 18)
+                        .addComponent(Jbutonlimpar1)))
+                .addContainerGap(829, Short.MAX_VALUE))
         );
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
-    private void jButtonEnviarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonEnviarActionPerformed
+    private void jButtonMacacoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtonMacacoActionPerformed
         // TODO add your handling code here:
-    }//GEN-LAST:event_jButtonEnviarActionPerformed
+        
+    }//GEN-LAST:event_jButtonMacacoActionPerformed
+
+    private void jButtoncomecarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jButtoncomecarActionPerformed
+        // TODO add your handling code here:
+        jLabelSmile.setEnabled(true);
+        jLabelSmile.setText("ENVIADO");
+        jLabelSmile.setIcon(new javax.swing.ImageIcon(getClass().getResource("/macaco smile.jpg")));
+    }//GEN-LAST:event_jButtoncomecarActionPerformed
+
+    private void JbutonlimparActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_JbutonlimparActionPerformed
+
+       jTextFieldNome.setText (null);
+    }//GEN-LAST:event_JbutonlimparActionPerformed
 
     private void jTextFieldNomeActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jTextFieldNomeActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_jTextFieldNomeActionPerformed
+
+    private void Jbutonlimpar1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_Jbutonlimpar1ActionPerformed
+        // TODO add your handling code here:
+        dispose();
+    }//GEN-LAST:event_Jbutonlimpar1ActionPerformed
 
     /**
      * @param args the command line arguments
@@ -170,12 +262,17 @@ public class NewJFrame extends javax.swing.JFrame {
 
     
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JButton jButtonEnviar;
+    private javax.swing.JButton Jbutonlimpar;
+    private javax.swing.JButton Jbutonlimpar1;
+    private javax.swing.JButton jButtonMacaco;
+    private javax.swing.JButton jButtoncomecar;
     private javax.swing.JLabel jLabelNome;
+    private javax.swing.JLabel jLabelSmile;
     private javax.swing.JLabel jLabeltitle;
     private javax.swing.JLabel jLabeltitle1;
+    private javax.swing.JLabel jLabeltitle2;
+    private javax.swing.JLabel jLabeltitle3;
     private javax.swing.JProgressBar jProgressBar1;
-    private javax.swing.JRadioButton jRadioButton1;
     private javax.swing.JScrollBar jScrollBar1;
     private javax.swing.JTextField jTextFieldNome;
     // End of variables declaration//GEN-END:variables
